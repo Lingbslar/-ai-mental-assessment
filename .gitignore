@@ -1,0 +1,17 @@
+node_modules/
+target/
+*.class
+*.jar
+*.war
+dist/
+*.log
+.idea/
+*.iml
+.vscode/
+.env
+*.local
+application.yml
+.claude/
+extracted_*.txt
+/tmp/
+Thumbs.db
